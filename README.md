@@ -1,7 +1,7 @@
 # AI Engineer Tracker
 
 A deploy-ready React + Vite website for tracking AI learning, development tasks, and daily progress.
-
+in this app you can basically track your study
 ## Setup
 
 1. Install dependencies:
